@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Tuner</title>
+    <item>
+      <title>Tuner 0.3.0</title>
+      <pubDate>Tue, 15 Dec 2026 18:54:04 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>See the song that&#x27;s playing, where the station names it.</li><li>Every region lists all its stations, with a genre filter above.</li><li>Names and shows that don&#x27;t fit scroll when you hover them.</li><li>Tuner can now update itself: Settings, General, or right-click the menu bar icon.</li><li>New stations, 103 in total.</li><li>A new app icon, temporary for now.</li></ul>]]></description>
+      <enclosure url="https://github.com/nndrch/tuner-releases/releases/download/v0.3.0/Tuner-0.3.0.zip" type="application/octet-stream" sparkle:edSignature="YEntQ9/u1JvGUlToVDNVN33ImRiaX6queUKlmDQmCiJYvy0tyokzc8U9mRaIN3xGyM8hjwGS/6CvC+BxQyIgCg==" length="1825505"/>
+    </item>
+  </channel>
+</rss>
